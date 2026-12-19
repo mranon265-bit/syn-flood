@@ -1,0 +1,9 @@
+#cloud-config
+hostname: syn-victim
+ssh_pwauth: true
+users:
+  - name: victim
+    shell: /bin/bash
+    sudo: ALL=(ALL) NOPASSWD:ALL
+    lock_passwd: false
+    plain_text_passwd: victim
